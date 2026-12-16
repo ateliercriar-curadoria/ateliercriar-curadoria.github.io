@@ -365,7 +365,7 @@
           return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener sponsored">' + esc(txt) + " →</a>";
         }).join("");
         return '<article class="product" id="peca-' + esc(p.n) + '">' +
-          '<div class="ph"><img src="' + esc(p.foto) + '" alt="' + esc(p.nome) + '" loading="lazy" />' +
+          '<div class="ph"><img src="' + esc(p.foto || "img/avatar.webp") + '" alt="' + esc(p.nome) + '" loading="lazy" />' +
                     '<span class="tag">nº ' + esc(p.n) + "</span></div>" +
           '<div class="body"><h3 class="pname">' + esc(p.nome) + "</h3>" +
           '<div class="prices">' + old + '<span class="price">' + esc(p.preco) + "</span></div>" +
