@@ -1,0 +1,10 @@
+{
+  "canal": "https://whatsapp.com/channel/0029VbE4uUQHLHQWm93zbF3Y",
+  "produtos": [
+    { "n": 1, "post": "casa com cara de abraço", "data": "2026-12-10", "nome": "Caixa organizadora 140L", "preco": "R$ 15,99", "foto": "img/p1.webp", "links": [{ "loja": "Shopee", "url": "https://s.shopee.com.br/7KzLybO99D" }] },
+    { "n": 2, "post": "casa com cara de abraço", "data": "2026-12-10", "nome": "Abajur LED sem fio", "preco": "R$ 57,42", "foto": "img/p2.webp", "links": [{ "loja": "Shopee", "url": "https://s.shopee.com.br/AUwNkdouDU" }] },
+    { "n": 3, "post": "casa com cara de abraço", "data": "2026-12-10", "nome": "Arandela de cristal", "preco": "R$ 75,00", "foto": "img/p3.webp", "links": [{ "loja": "Shopee", "url": "https://s.shopee.com.br/AKcxZ6nKyn" }] },
+    { "n": 4, "post": "casa com cara de abraço", "data": "2026-12-10", "nome": "Pendente borboleta", "preco": "R$ 54,90", "foto": "img/p4.webp", "links": [{ "loja": "Shopee", "url": "https://s.shopee.com.br/6q35Okd3VO" }] },
+    { "n": 5, "post": "casa com cara de abraço", "data": "2026-12-10", "nome": "Sofá orgânico bouclé", "preco": "R$ 573,39", "foto": "img/p5.webp", "links": [{ "loja": "Shopee", "url": "https://s.shopee.com.br/6L6oomqFsW" }] }
+  ]
+}
